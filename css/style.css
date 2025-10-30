@@ -1,0 +1,113 @@
+* {
+  box-sizing: border-box;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+
+body {
+  margin: 0;
+  padding: 16px;
+  background: #f7f7f7;
+}
+
+header {
+  background: #2b7a78;
+  color: white;
+  padding: 12px;
+  border-radius: 8px;
+}
+
+h1 {
+  margin: 0;
+}
+
+main {
+  margin-top: 16px;
+}
+
+.task {
+  background: white;
+  padding: 12px;
+  margin: 12px 0;
+  border-radius: 6px;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.08);
+}
+
+#square {
+  width: 80px;
+  height: 80px;
+  background: #ff6b6b;
+  position: relative;
+  margin-top: 12px;
+  left: 0;
+  top: 0;
+}
+
+#collapsible-panel {
+  background: #e8f6f3;
+  padding: 8px;
+  margin-top: 8px;
+  border-radius: 4px;
+}
+
+#gallery {
+  display: flex;
+  gap: 12px;
+  align-items: flex-start;
+}
+
+.thumbs {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.thumb {
+  cursor: pointer;
+  border-radius: 4px;
+  display: block;
+}
+
+#preview img {
+  max-width: 400px;
+  border-radius: 6px;
+}
+
+button {
+  margin: 4px 6px 4px 0;
+  padding: 6px 10px;
+  border-radius: 4px;
+  border: 1px solid #ccc;
+  background: #fff;
+  cursor: pointer;
+}
+
+button:hover {
+  box-shadow: 0 1px 4px rgba(0, 0, 0, 0.12);
+}
+
+.student-info {
+  opacity: 0.9;
+}
+
+.thumbs img.thumb {
+  width: 120px;       
+  height: 80px;       
+ 
+  border-radius: 6px;
+  cursor: pointer;
+  transition: transform 0.2s;
+}
+
+#preview img {
+  width: 500px;       
+  height: 350px;       
+  border-radius: 10px;
+}
+
+#task6 img {
+  width: 200px;
+  height: 200px;
+  object-fit: cover;
+  border-radius: 8px;
+}
